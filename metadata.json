@@ -1,0 +1,6 @@
+{
+  "name": "Crop Production Prediction",
+  "description": "ML-powered crop production and yield prediction web application using 2001-2014 Indian agricultural dataset.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

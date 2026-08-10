@@ -1,0 +1,113 @@
+Crop,Variety,State,Season,Year,Area_Hectares,Production_Tonnes,Unit,Cost_Per_Hectare_INR,Recommended_Zone
+Rice,HYV IR-64,Punjab,Kharif,2001,2600000,9100000,Tonnes,18500,Indo-Gangetic Plains
+Rice,HYV IR-64,Punjab,Kharif,2005,2650000,10200000,Tonnes,21000,Indo-Gangetic Plains
+Rice,HYV IR-64,Punjab,Kharif,2010,2800000,11200000,Tonnes,26000,Indo-Gangetic Plains
+Rice,HYV IR-64,Punjab,Kharif,2014,2890000,11800000,Tonnes,31000,Indo-Gangetic Plains
+Rice,Swarna,West Bengal,Kharif,2001,5800000,13800000,Tonnes,16000,Coastal Regions
+Rice,Swarna,West Bengal,Kharif,2008,5750000,14700000,Tonnes,22000,Coastal Regions
+Rice,Swarna,West Bengal,Kharif,2014,5400000,15300000,Tonnes,28500,Coastal Regions
+Rice,MTU-1010,Andhra Pradesh,Kharif,2001,3900000,11500000,Tonnes,17500,Southern Peninsula
+Rice,MTU-1010,Andhra Pradesh,Kharif,2008,4000000,12800000,Tonnes,23000,Southern Peninsula
+Rice,MTU-1010,Andhra Pradesh,Kharif,2014,3750000,13100000,Tonnes,29000,Southern Peninsula
+Rice,Samba Mahsuri,Uttar Pradesh,Kharif,2001,5900000,12500000,Tonnes,15500,Indo-Gangetic Plains
+Rice,Samba Mahsuri,Uttar Pradesh,Kharif,2007,5950000,13700000,Tonnes,20500,Indo-Gangetic Plains
+Rice,Samba Mahsuri,Uttar Pradesh,Kharif,2014,5870000,14600000,Tonnes,27000,Indo-Gangetic Plains
+Wheat,HD-2967,Uttar Pradesh,Rabi,2001,9100000,25200000,Tonnes,14000,Indo-Gangetic Plains
+Wheat,HD-2967,Uttar Pradesh,Rabi,2008,9400000,28500000,Tonnes,19500,Indo-Gangetic Plains
+Wheat,HD-2967,Uttar Pradesh,Rabi,2014,9850000,30000000,Tonnes,26000,Indo-Gangetic Plains
+Wheat,PBW-343,Punjab,Rabi,2001,3400000,15400000,Tonnes,19000,Indo-Gangetic Plains
+Wheat,PBW-343,Punjab,Rabi,2008,3500000,15700000,Tonnes,24000,Indo-Gangetic Plains
+Wheat,PBW-343,Punjab,Rabi,2014,3510000,16100000,Tonnes,30500,Indo-Gangetic Plains
+Wheat,Sharbati,Madhya Pradesh,Rabi,2001,4100000,8200000,Tonnes,13000,Central Black Soil Zone
+Wheat,Sharbati,Madhya Pradesh,Rabi,2008,4600000,10500000,Tonnes,18000,Central Black Soil Zone
+Wheat,Sharbati,Madhya Pradesh,Rabi,2014,5700000,13900000,Tonnes,24500,Central Black Soil Zone
+Wheat,WH-711,Haryana,Rabi,2001,2300000,9600000,Tonnes,18000,Indo-Gangetic Plains
+Wheat,WH-711,Haryana,Rabi,2014,2500000,11800000,Tonnes,28000,Indo-Gangetic Plains
+Sugarcane,Co-0238,Uttar Pradesh,Whole Year,2001,2000000,115000000,Tonnes,35000,Indo-Gangetic Plains
+Sugarcane,Co-0238,Uttar Pradesh,Whole Year,2008,2150000,130000000,Tonnes,46000,Indo-Gangetic Plains
+Sugarcane,Co-0238,Uttar Pradesh,Whole Year,2014,2200000,138000000,Tonnes,58000,Indo-Gangetic Plains
+Sugarcane,Co-86032,Maharashtra,Whole Year,2001,600000,45000000,Tonnes,38000,Deccan Plateau
+Sugarcane,Co-86032,Maharashtra,Whole Year,2008,850000,68000000,Tonnes,50000,Deccan Plateau
+Sugarcane,Co-86032,Maharashtra,Whole Year,2014,1020000,81000000,Tonnes,62000,Deccan Plateau
+Sugarcane,Co-86032,Karnataka,Whole Year,2001,350000,28000000,Tonnes,37000,Deccan Plateau
+Sugarcane,Co-86032,Karnataka,Whole Year,2014,480000,41000000,Tonnes,59000,Deccan Plateau
+Cotton,Bt Cotton Bollgard II,Gujarat,Kharif,2001,1600000,3200000,Bales,21000,Western Arid Zone
+Cotton,Bt Cotton Bollgard II,Gujarat,Kharif,2008,2400000,9800000,Bales,28000,Western Arid Zone
+Cotton,Bt Cotton Bollgard II,Gujarat,Kharif,2014,3000000,11200000,Bales,36000,Western Arid Zone
+Cotton,Bt Cotton Bollgard II,Maharashtra,Kharif,2001,3100000,3100000,Bales,19500,Deccan Plateau
+Cotton,Bt Cotton Bollgard II,Maharashtra,Kharif,2008,3800000,7200000,Bales,26500,Deccan Plateau
+Cotton,Bt Cotton Bollgard II,Maharashtra,Kharif,2014,4190000,8900000,Bales,34000,Deccan Plateau
+Cotton,MCU-5,Telangana,Kharif,2001,1100000,1800000,Bales,20000,Deccan Plateau
+Cotton,MCU-5,Telangana,Kharif,2014,1700000,5200000,Bales,33000,Deccan Plateau
+Maize,HQPM-1,Karnataka,Kharif,2001,750000,2100000,Tonnes,12000,Deccan Plateau
+Maize,HQPM-1,Karnataka,Kharif,2014,1380000,4400000,Tonnes,21000,Deccan Plateau
+Maize,Dhamil,Rajasthan,Kharif,2001,980000,1400000,Tonnes,11000,Western Arid Zone
+Maize,Dhamil,Rajasthan,Kharif,2014,1100000,2200000,Tonnes,18500,Western Arid Zone
+Maize,Bioseed-9681,Bihar,Rabi,2001,580000,1600000,Tonnes,13000,Indo-Gangetic Plains
+Maize,Bioseed-9681,Bihar,Rabi,2014,720000,2800000,Tonnes,22000,Indo-Gangetic Plains
+Gram,JG-11,Madhya Pradesh,Rabi,2001,2500000,2200000,Tonnes,10500,Central Black Soil Zone
+Gram,JG-11,Madhya Pradesh,Rabi,2008,2800000,2900000,Tonnes,15000,Central Black Soil Zone
+Gram,JG-11,Madhya Pradesh,Rabi,2014,3100000,3600000,Tonnes,21000,Central Black Soil Zone
+Gram,JG-11,Rajasthan,Rabi,2001,1400000,1100000,Tonnes,10000,Western Arid Zone
+Gram,JG-11,Rajasthan,Rabi,2014,1800000,1650000,Tonnes,19500,Western Arid Zone
+Groundnut,TAG-24,Gujarat,Kharif,2001,1900000,1800000,Tonnes,14500,Western Arid Zone
+Groundnut,TAG-24,Gujarat,Kharif,2008,1850000,2600000,Tonnes,21000,Western Arid Zone
+Groundnut,TAG-24,Gujarat,Kharif,2014,1650000,3100000,Tonnes,29000,Western Arid Zone
+Groundnut,TMV-2,Tamil Nadu,Kharif,2001,650000,1200000,Tonnes,16000,Southern Peninsula
+Groundnut,TMV-2,Tamil Nadu,Kharif,2014,480000,1050000,Tonnes,27500,Southern Peninsula
+Mustard,Pusa Bold,Rajasthan,Rabi,2001,2200000,2800000,Tonnes,11500,Western Arid Zone
+Mustard,Pusa Bold,Rajasthan,Rabi,2008,2600000,3700000,Tonnes,17000,Western Arid Zone
+Mustard,Pusa Bold,Rajasthan,Rabi,2014,2850000,4400000,Tonnes,24000,Western Arid Zone
+Mustard,Pusa Bold,Haryana,Rabi,2001,550000,820000,Tonnes,12000,Indo-Gangetic Plains
+Mustard,Pusa Bold,Haryana,Rabi,2014,600000,1150000,Tonnes,23000,Indo-Gangetic Plains
+Soybean,JS-335,Madhya Pradesh,Kharif,2001,4200000,4100000,Tonnes,12500,Central Black Soil Zone
+Soybean,JS-335,Madhya Pradesh,Kharif,2008,5300000,6200000,Tonnes,18500,Central Black Soil Zone
+Soybean,JS-335,Madhya Pradesh,Kharif,2014,5600000,6800000,Tonnes,25000,Central Black Soil Zone
+Soybean,JS-335,Maharashtra,Kharif,2001,1200000,1150000,Tonnes,13000,Deccan Plateau
+Soybean,JS-335,Maharashtra,Kharif,2014,3800000,4600000,Tonnes,26000,Deccan Plateau
+Potato,Kufri Jyoti,Uttar Pradesh,Rabi,2001,450000,9800000,Tonnes,28000,Indo-Gangetic Plains
+Potato,Kufri Jyoti,Uttar Pradesh,Rabi,2014,580000,14200000,Tonnes,42000,Indo-Gangetic Plains
+Potato,Kufri Jyoti,West Bengal,Rabi,2001,310000,7500000,Tonnes,31000,Coastal Regions
+Potato,Kufri Jyoti,West Bengal,Rabi,2014,420000,11600000,Tonnes,45000,Coastal Regions
+Bajra,HHB-67,Rajasthan,Kharif,2001,4800000,3800000,Tonnes,8500,Western Arid Zone
+Bajra,HHB-67,Rajasthan,Kharif,2014,4400000,4600000,Tonnes,16000,Western Arid Zone
+Bajra,HHB-67,Uttar Pradesh,Kharif,2001,890000,1400000,Tonnes,9000,Indo-Gangetic Plains
+Bajra,HHB-67,Uttar Pradesh,Kharif,2014,920000,1950000,Tonnes,17000,Indo-Gangetic Plains
+Jowar,CSH-9,Maharashtra,Kharif,2001,4900000,3900000,Tonnes,9500,Deccan Plateau
+Jowar,CSH-9,Maharashtra,Kharif,2014,3500000,2800000,Tonnes,17500,Deccan Plateau
+Jowar,M35-1,Karnataka,Rabi,2001,1800000,1400000,Tonnes,9000,Deccan Plateau
+Jowar,M35-1,Karnataka,Rabi,2014,1200000,1100000,Tonnes,16500,Deccan Plateau
+Onion,Agrifound Dark Red,Maharashtra,Rabi,2001,160000,2800000,Tonnes,32000,Deccan Plateau
+Onion,Agrifound Dark Red,Maharashtra,Rabi,2014,450000,8900000,Tonnes,54000,Deccan Plateau
+Onion,Agrifound Dark Red,Karnataka,Rabi,2001,110000,1200000,Tonnes,30000,Deccan Plateau
+Onion,Agrifound Dark Red,Karnataka,Rabi,2014,190000,2600000,Tonnes,48000,Deccan Plateau
+Tea,Assam Orthodox,Assam,Whole Year,2001,230000,450000,Tonnes,45000,Hilly/Northeast Zone
+Tea,Assam Orthodox,Assam,Whole Year,2014,310000,630000,Tonnes,72000,Hilly/Northeast Zone
+Tea,Darjeeling Tea,West Bengal,Whole Year,2001,110000,160000,Tonnes,52000,Coastal Regions
+Tea,Darjeeling Tea,West Bengal,Whole Year,2014,125000,210000,Tonnes,88000,Coastal Regions
+Coffee,Arabica S-795,Karnataka,Whole Year,2001,180000,210000,Tonnes,40000,Southern Peninsula
+Coffee,Arabica S-795,Karnataka,Whole Year,2014,220000,240000,Tonnes,68000,Southern Peninsula
+Coffee,Robusta,Kerala,Whole Year,2001,84000,68000,Tonnes,38000,Southern Peninsula
+Coffee,Robusta,Kerala,Whole Year,2014,85000,69000,Tonnes,61000,Southern Peninsula
+Jute,JRC-212,West Bengal,Kharif,2001,580000,7500000,Bales,18000,Coastal Regions
+Jute,JRC-212,West Bengal,Kharif,2014,560000,8100000,Bales,28000,Coastal Regions
+Jute,JRC-212,Assam,Kharif,2001,75000,720000,Bales,16000,Hilly/Northeast Zone
+Jute,JRC-212,Assam,Kharif,2014,81000,890000,Bales,25000,Hilly/Northeast Zone
+Pulses (Tur),BDN-2,Maharashtra,Kharif,2001,1050000,820000,Tonnes,11000,Deccan Plateau
+Pulses (Tur),BDN-2,Maharashtra,Kharif,2014,1250000,1150000,Tonnes,22000,Deccan Plateau
+Pulses (Tur),UPAS-120,Uttar Pradesh,Kharif,2001,420000,390000,Tonnes,10500,Indo-Gangetic Plains
+Pulses (Tur),UPAS-120,Uttar Pradesh,Kharif,2014,340000,320000,Tonnes,21000,Indo-Gangetic Plains
+Rice,Swarna,Bihar,Kharif,2001,3200000,5100000,Tonnes,14500,Indo-Gangetic Plains
+Rice,Swarna,Bihar,Kharif,2014,3350000,6800000,Tonnes,25000,Indo-Gangetic Plains
+Wheat,HD-2967,Bihar,Rabi,2001,2100000,4300000,Tonnes,13500,Indo-Gangetic Plains
+Wheat,HD-2967,Bihar,Rabi,2014,2250000,5200000,Tonnes,24000,Indo-Gangetic Plains
+Mustard,Pusa Bold,Madhya Pradesh,Rabi,2001,620000,680000,Tonnes,11000,Central Black Soil Zone
+Mustard,Pusa Bold,Madhya Pradesh,Rabi,2014,780000,1050000,Tonnes,22500,Central Black Soil Zone
+Rice,Mahsuri,Odisha,Kharif,2001,4400000,6900000,Tonnes,15000,Coastal Regions
+Rice,Mahsuri,Odisha,Kharif,2014,4100000,8300000,Tonnes,26000,Coastal Regions
+Rice,Swarna,Chhattisgarh,Kharif,2001,3700000,4800000,Tonnes,14000,Central Black Soil Zone
+Rice,Swarna,Chhattisgarh,Kharif,2014,3800000,6400000,Tonnes,24500,Central Black Soil Zone
+Rice,Ranjit,Assam,Kharif,2001,2400000,3800000,Tonnes,14000,Hilly/Northeast Zone
+Rice,Ranjit,Assam,Kharif,2014,2500000,4900000,Tonnes,23500,Hilly/Northeast Zone
+Rice,Matta,Kerala,Autumn,2001,310000,720000,Tonnes,21000,Southern Peninsula
+Rice,Matta,Kerala,Autumn,2014,198000,560000,Tonnes,34000,Southern Peninsula
